@@ -1,29 +1,29 @@
-# Halil Palta - Kişisel Web Sitesi
+# Halil Palta - Personal Website
 
-HTML5 UP "Read Only" temasından uyarlanmış tek sayfalık kişisel tanıtım sitesi.
+A one-page personal site adapted from the HTML5 UP "Read Only" theme.
 
-## GitHub Pages ile Yayınlama
+## Publishing with GitHub Pages
 
-1. GitHub'da yeni bir repo oluşturun (örn. `halil-palta.github.io` — bu isimde bir repo kullanıcı adınızla eşleşirse site doğrudan `https://kullaniciadi.github.io` adresinde yayınlanır. Farklı bir isim kullanırsanız site `https://kullaniciadi.github.io/repo-adi` adresinde yayınlanır).
-2. Bu klasördeki tüm dosyaları (index.html, assets/, images/) reponun kök dizinine yükleyin:
+1. Create a new repo on GitHub (e.g. `halil-palta.github.io` — if the repo name matches `yourusername.github.io`, the site is published directly at `https://yourusername.github.io`. With any other name, it's published at `https://yourusername.github.io/repo-name`).
+2. Upload every file in this folder (index.html, assets/, images/, .nojekyll) to the root of the repo:
    ```bash
    git init
    git add .
-   git commit -m "İlk yayın"
+   git commit -m "Initial publish"
    git branch -M main
-   git remote add origin https://github.com/KULLANICI_ADINIZ/REPO_ADINIZ.git
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
    git push -u origin main
    ```
-3. GitHub'da repo sayfasında **Settings > Pages** bölümüne gidin.
-4. "Source" kısmından **Deploy from a branch** seçin, branch olarak **main** ve klasör olarak **/(root)** seçip kaydedin.
-5. Birkaç dakika içinde siteniz `https://KULLANICI_ADINIZ.github.io/REPO_ADINIZ/` adresinde yayında olacaktır.
+3. On GitHub, go to **Settings > Pages** in the repo.
+4. Under "Source", choose **Deploy from a branch**, select branch **main** and folder **/(root)**, then save.
+5. Within a few minutes your site will be live at `https://YOUR_USERNAME.github.io/YOUR_REPO/`.
 
-## Not: İletişim Formu
+## Note on the Contact Form
 
-Site tamamen statik olduğu için (GitHub Pages backend/sunucu çalıştırmaz) sayfadaki iletişim formu şu an herhangi bir yere veri göndermiyor. Formun gerçekten e-posta göndermesini isterseniz [Formspree](https://formspree.io) gibi ücretsiz bir servise kaydolup `<form method="post" action="#">` satırındaki `action="#"` kısmını Formspree'nin size verdiği URL ile değiştirmeniz yeterli. E-posta ve telefon linkleri (mailto: / tel:) zaten çalışır durumda.
+Since this is a fully static site (GitHub Pages doesn't run a backend/server), the contact form doesn't currently send data anywhere. If you want it to actually send email, sign up for a free service like [Formspree](https://formspree.io) and replace `action="#"` in the `<form method="post" action="#">` line with the URL Formspree gives you. The email and phone links (mailto: / tel:) already work as-is.
 
-## Değiştirmek İsteyebilecekleriniz
+## Things You Might Want to Change
 
-- `images/avatar.jpg` — profil fotoğrafınızla değiştirin
-- `images/banner.jpg`, `pic01.jpg`, `pic02.jpg`, `pic03.jpg` — kendi görselleriniz
-- `index.html` içindeki metinler
+- `images/avatar.jpg` — replace with your profile photo
+- `images/banner.jpg`, `pic01.jpg`, `pic02.jpg`, `pic03.jpg` — replace with your own images
+- The text inside `index.html`
